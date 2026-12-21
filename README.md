@@ -1,6 +1,6 @@
 # Hi, I'm Sailaxman Koppula 👋
 
-I'm a Government major at UT Austin (BA, expected May 2028) and an incoming Summer 2027 Operations Summer Analyst at Goldman Sachs. I build AI projects at hackathons in the San Francisco area, and I've worked on AI policy through a campus legal club.
+I'm a government student at UT Austin exploring tech, and I'm incoming at Goldman Sachs. I previously built my own startup, an AI-native client portal for AI agencies, and grew it to around 100 users before stepping away. More recently, I've been competing at hackathons, including winning 3 on a recent trip to SF.
 
 ## Featured projects
 
@@ -23,7 +23,7 @@ Most of my hackathon work is in team repositories, linked below.
 
 ## Background
 
-- BA in Government, The University of Texas at Austin
-- Incoming Operations Summer Analyst, Goldman Sachs (Summer 2027)
-- AI hackathon builder, San Francisco Bay Area
-- AI policy work through a campus legal club
+- Government student at UT Austin, exploring tech
+- Incoming at Goldman Sachs
+- Previously founded a startup: an AI-native client portal for AI agencies, grown to around 100 users
+- Hackathon competitor, including 3 wins on a recent SF trip
