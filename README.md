@@ -1,6 +1,6 @@
 # Hi, I'm Sailaxman Koppula 👋
 
-I'm a government student at UT Austin exploring tech, and I'm incoming at Goldman Sachs. I previously built my own startup, an AI-native client portal for AI agencies, and grew it to around 100 users before stepping away. More recently, I've been competing at hackathons, including winning 3 on a recent trip to SF.
+I'm a government student at UT Austin, who was set on becoming an attorney, but now I'm exploring tech. I previously built my own startup, an AI-native client portal for AI agencies, and grew it to around 100 users before stepping away. More recently, I've been competing at hackathons, including winning 3 on a recent trip to SF.
 
 ## Featured projects
 
